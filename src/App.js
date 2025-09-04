@@ -3,22 +3,29 @@ import './App.css';
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+
+
+
+<body
+  style={{
+    backgroundImage: "url('/bg new.png')",
+    backgroundSize: "cover",
+    backgroundAttachment: "fixed",
+    backgroundColor: "blue",
+  }}
+>
+
+ 
+<header class="masthead">
+  <div class="container text-center">
+    <img class="interactive-image" src="/id-transparent.png" alt="My ID Photo" />
+    <h1 class="masthead-heading text-uppercase">Honeydei Yssabelle Nakagawa</h1>
+    <p class="masthead-subheading improved-subheading">A student developer dedicated to creating impactful projects.</p>
+    <a class="btn btn-dark btn-xl text-uppercase" href="/about">Tell Me More</a>
+  </div>
+</header>
+</body>
+
   );
 }
 
